@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <h1>Resume Builder</h1>
+    <div id="timer">Time Remaining: <span id="countdown">20:00</span></div>
+    <div id="status" class="<%= formActive ? 'status-active' : 'status-disabled' %>"><%= formActive ? 'Form is active' : 'Form has expired' %></div>
+    <hr>
+    <form id="resumeForm" action="/resume" method="POST">
+        <label>Name :</label>
+        <input type="text" id="name" name="Name" <%= formActive ? '' : 'disabled' %>>
+        <label>Adress :</label>
+        <input type="text" id="address" name="Adress" <%= formActive ? '' : 'disabled' %>><br>
+        <hr>
+        <label>Professional Synopsys :</label><br>
+        <input type="text" id="professionalSynopsys" name="ProfessionalSynopsys" <%= formActive ? '' : 'disabled' %>><br>
+        <hr>
+        <label>Technical Skills :</label><hr>
+        <input type="text" id="technicalSkills" name="TechnicalSkill" <%= formActive ? '' : 'disabled' %>><br>
+        <hr>
+        <label>Project :</label><br>
+        <input type="text" id="projects" name="Projects" <%= formActive ? '' : 'disabled' %>><br>
+        <hr>
+        <label>Particepation/Achievements :</label><br>
+        <input type="text" id="participation" name="Participation" <%= formActive ? '' : 'disabled' %>><br>
+        <hr>
+        <button type="submit" id="submitBtn" <%= formActive ? '' : 'disabled' %>>Submit</button>
+    </form>
+
+</body>
+</html>
